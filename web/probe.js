@@ -74,3 +74,4 @@ function get(url, headers) {
 // forkci second push 1905a after-approve test
 
 // fork PR probe 1922 (from org fork)
+// push 1 after fresh CI enable (1922)
