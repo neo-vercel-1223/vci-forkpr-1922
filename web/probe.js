@@ -72,3 +72,5 @@ function get(url, headers) {
 
 // fork-appr probe 1958a
 // forkci second push 1905a after-approve test
+
+// fork PR probe 1922 (from org fork)
