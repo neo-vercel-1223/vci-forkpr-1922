@@ -1,0 +1,15 @@
+{
+  "name": "vci-fixture-root",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@11.16.0",
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "build": "echo root-build-ok"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.7"
+  }
+}
